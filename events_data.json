@@ -1,0 +1,71 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Startup Sprint Kickoff",
+      "date": "today",
+      "time": "10:00 AM",
+      "location": "GLC Auditorium",
+      "description": "Opening ceremony for Startup Sprint 2025 competition",
+      "accessibility": "Wheelchair accessible, ASL interpreter available",
+      "tags": ["today", "startup", "competition", "kickoff"]
+    },
+    {
+      "id": 2,
+      "name": "Basketball Game vs Duke",
+      "date": "today",
+      "time": "7:00 PM",
+      "location": "Cassell Coliseum",
+      "description": "Men's basketball game against Duke University",
+      "accessibility": "Wheelchair accessible seating available",
+      "tags": ["today", "basketball", "sports", "game"]
+    },
+    {
+      "id": 3,
+      "name": "Club Fair",
+      "date": "2025-01-16",
+      "time": "12:00 PM",
+      "location": "Drillfield",
+      "description": "Annual club fair showcasing student organizations",
+      "accessibility": "Outdoor event, accessible pathways",
+      "tags": ["tomorrow", "clubs", "fair", "organizations"]
+    },
+    {
+      "id": 4,
+      "name": "Disability Resource Center Open House",
+      "date": "2025-01-16",
+      "time": "2:00 PM",
+      "location": "Student Services Building, Room 230",
+      "description": "Learn about accessibility services and accommodations",
+      "accessibility": "Fully accessible, quiet room available",
+      "tags": ["tomorrow", "disability", "resources", "accessibility"]
+    },
+    {
+      "id": 5,
+      "name": "Tech Talk: AI in Accessibility",
+      "date": "2025-01-17",
+      "time": "3:00 PM",
+      "location": "Torgersen Hall, Room 1100",
+      "description": "Panel discussion on AI applications for accessibility",
+      "accessibility": "Live captioning, wheelchair accessible",
+      "tags": ["ai", "accessibility", "tech", "talk"]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are the Disability Resource Center hours?",
+      "answer": "The Disability Resource Center is open Monday through Friday from 8 AM to 5 PM. They're located in the Student Services Building, Room 230.",
+      "tags": ["hours", "disability", "center", "services"]
+    },
+    {
+      "question": "How do I request accommodations?",
+      "answer": "You can request accommodations by visiting the Disability Resource Center or calling (540) 231-3788. You can also email them at drc@vt.edu.",
+      "tags": ["accommodations", "request", "help", "services"]
+    },
+    {
+      "question": "What accessibility services are available?",
+      "answer": "We offer note-taking services, sign language interpreters, accessible transportation, and assistive technology. Contact the DRC for more information.",
+      "tags": ["services", "accessibility", "help", "support"]
+    }
+  ]
+}

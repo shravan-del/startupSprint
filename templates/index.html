@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5Senses - Voice AI Accessibility Agent</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-microphone-alt"></i>
+                <span>5Senses</span>
+            </div>
+            <div class="tagline">Voice AI for Campus Accessibility</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>No Student Left Behind</h1>
+                    <p class="hero-subtitle">Voice-first accessibility for campus life at Virginia Tech</p>
+                    <div class="demo-controls">
+                        <button id="startDemo" class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            Start Demo
+                        </button>
+                        <button id="stopDemo" class="btn btn-secondary" disabled>
+                            <i class="fas fa-stop"></i>
+                            Stop Demo
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Voice Interface -->
+            <section class="voice-interface">
+                <div class="voice-container">
+                    <div class="voice-visualizer">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                        <div class="wave wave-4"></div>
+                        <div class="wave wave-5"></div>
+                    </div>
+                    <div class="voice-status">
+                        <i class="fas fa-microphone"></i>
+                        <span id="voiceStatus">Ready to listen</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conversation Display -->
+            <section class="conversation">
+                <div class="conversation-header">
+                    <h3>Live Conversation</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0/3</span>
+                </div>
+                
+                <div class="conversation-content" id="conversationContent">
+                    <div class="welcome-message">
+                        <div class="message ai-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <p>Hi! I'm 5Senses, your voice AI accessibility agent. I'm here to help you discover campus events and services at Virginia Tech. Ask me anything!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard -->
+            <section class="dashboard">
+                <div class="dashboard-grid">
+                    <!-- Events Card -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-calendar-alt"></i> Today's Events</h3>
+                        </div>
+                        <div class="card-content" id="eventsList">
+                            <div class="loading">Loading events...</div>
+                        </div>
+                    </div>
+
+                    <!-- Services Card -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-universal-access"></i> Accessibility Services</h3>
+                        </div>
+                        <div class="card-content" id="servicesList">
+                            <div class="loading">Loading services...</div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Card -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-chart-bar"></i> Demo Stats</h3>
+                        </div>
+                        <div class="card-content" id="statsContent">
+                            <div class="stat">
+                                <span class="stat-number" id="totalEvents">0</span>
+                                <span class="stat-label">Events Available</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="totalFAQs">0</span>
+                                <span class="stat-label">Services Listed</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="queriesProcessed">0</span>
+                                <span class="stat-label">Queries Processed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 5Senses - Startup Sprint 2025 @ Virginia Tech</p>
+            <p>Voice-first accessibility for campus life</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
